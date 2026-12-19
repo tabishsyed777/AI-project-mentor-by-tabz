@@ -99,3 +99,19 @@ Tests mock Ollama; they do not require a running model. GitHub Actions runs the 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["AI-project-mentor-by-tabz"]
+    root --> n0["tests/ (2 files): Automated tests"]
+    root --> n1[".github/ (1 files): GitHub Actions workflows"]
+    root --> n2[".streamlit/ (1 files): Project file"]
+    root --> n3["app.py: Application entrypoint"]
+    root --> n4["mentor.py: Python source module"]
+    root --> n5["requirements.txt: Python dependency manifest"]
+    root --> ci[".github Workflows (CI)"]
+```
